@@ -1,3 +1,10 @@
+Mobile App Design
+Welcome to System Analysis Project.
+
+By: dyaustin and
+
+***
+
 <!-- this is a comment: anything between a "not arrow" and "end arrow" don't show up but exist" -->
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
