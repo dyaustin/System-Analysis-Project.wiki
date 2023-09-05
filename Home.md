@@ -27,6 +27,8 @@ A review of the existing website with feedback from the student body, provided t
 ![Screenshot (16)](https://github.com/dyaustin/System-Analysis-Project/assets/143434158/84acda2b-096c-4fea-aa2c-e74557f8cef7)
 
 2. From Monday's class
+With this design we choose we felt it would work the best on a phone and tried to make it simple but have everything that would be needed.  We also took out the extra bits that a computer screen could have but on a phone it would just make it to much and make the phone look very busy.
+For now seeing OODA and what is involved with that and changing Millikin to a phone page which requires understanding the size different and the changes that would need to happen.  With the breaking it down into pieces it would be if it really needed or if it needs to be there where would be the best location and if it should stay throughout all pages. Once you started making the wireframe I would say you are away from the planning but you still could have to return to that if something unplanned from was found and needed.
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
@@ -48,5 +50,6 @@ Here we list any items removed due to space restrictions and why they were ("not
 No other items were removed from the initial mockup.
 
 ***
+
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
