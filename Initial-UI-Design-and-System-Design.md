@@ -10,11 +10,11 @@ Below is a draft sketch of the UI of what the Millikin page will look like when 
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. With the homepage we had to condense that shows on the computer by making tabs that can expand into larger tabs sense the size of the screen is a major factor.
+
+1. With the homepage the main tasks of a student would be to get to mymillikin. Another task is to see what is required for your main or other majors. The next important link for a student is to see what professors you could have or just what professors you could have in due time. The final thing that would be important is events so you know when games are and where they are located.
 
 
-2. With this design we choose we felt it would work the best on a phone and tried to make it simple but have everything that would be needed.  We also took out the extra bits that a computer screen could have but on a phone it would just make it to much and make the phone look very busy.
-For now seeing OODA and what is involved with that and changing Millikin to a phone page which requires understanding the size different and the changes that would need to happen.  With the breaking it down into pieces it would be if it really needed or if it needs to be there where would be the best location and if it should stay throughout all pages. Once you started making the wireframe I would say you are away from the planning but you still could have to return to that if something unplanned from was found and needed.
+2. With getting on the athletic page we still have all the functions of the page 
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
