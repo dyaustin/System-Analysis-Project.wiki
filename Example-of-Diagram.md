@@ -6,7 +6,9 @@ Below is a draft sketch of the UI of what the Millikin page will look like when 
 
 ![First try of Wireframe](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/Screenshot%20(16).png)
 
-(https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/Screenshot%20(16).png)
+Answer to the questions:
+With this design we choose we felt it would work the best on a phone and tried to make it simple but have everything that would be needed.  We also took out the extra bits that a computer screen could have but on a phone it would just make it to much and make the phone look very busy.
+For now seeing OODA and what is involved with that and changing Millikin to a phone page which requires understanding the size different and the changes that would need to happen.  With the breaking it down into pieces it would be if it really needed or if it needs to be there where would be the best location and if it should stay throughout all pages. Once you started making the wireframe I would say you are away from the planning but you still could have to return to that if something unplanned from was found and needed.
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
