@@ -4,7 +4,7 @@
 Below is a draft sketch of the UI of what the Millikin page will look like when converted to being on a phone.:
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
 
-![Class group diagram](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/IMG_1295.jpg)
+![Class Diagram](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/IMG_1298.JPG)
 
 Answer to the questions:
 With this design we choose we felt it would work the best on a phone and tried to make it simple but have everything that would be needed.  We also took out the extra bits that a computer screen could have but on a phone it would just make it to much and make the phone look very busy.
