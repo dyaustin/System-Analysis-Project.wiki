@@ -4,7 +4,7 @@
 Below is a draft sketch of the UI of what the Millikin page will look like when converted to being on a phone.:
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
 
-[![Class diagram from Wednesday 6th](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/IMG_1295.jpg)]
+![First try of Wireframe](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/Screenshot%20(16).png)
 
 (https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/Screenshot%20(16).png)
 <!-- ## = Heading 2 just like Word but made for websites to render -->
