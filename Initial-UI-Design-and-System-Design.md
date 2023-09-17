@@ -17,7 +17,11 @@ A review of the existing website with feedback from the student body, provided t
 
 3. Levels: This will provide the user with the ability to change how it appears, which will assist them in being better able to see and play the game, as well as making it easier for them to handle the sound, and possibly the music as well. Additionally, this will make it easier for them to handle how it sounds.
 
-4. Women’s Basketball Page- With this page we saw what was on the page and decided to keep all the information that was shown just condensed into the size.
+4. News/Updates: The user will be able to observe both what has been updated and what is anticipated to be included at some point in the time that is still in the period that is still in the future as a direct result of this feature.
+
+5. Shop: Because of this, we will be able to make money and add more levels to the game in addition to those that will be accessible in the version that can be played for free and does not need the player to pay anything. These levels will be in addition to those that will be accessible in the version that can be played for free and does not require the player to pay anything.
+
+6. Account: Players can switch between other phones or other devices on which the app is installed, and they are also able to connect with one another in the games without having to start from the very beginning again.
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
