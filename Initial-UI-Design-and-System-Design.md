@@ -1,10 +1,10 @@
 <!-- Heading one contains the initial wireframe, you add heading using "#" at the start of the line or the "h1" to "h3" above -->
 <!-- # = heading number (so ### = h3) -->
 # Initial Wireframe sketch
-Below is a draft sketch of the UI of what the Millikin page will look like when converted to being on a phone.:
+Below is a draft sketch of the the app we plan on having for our project.:
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
 
-![Class diagram from Wednesday 6th](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/IMG_1295.jpg)
+![Wire Frame for Class Project](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/Mobile%20App%20Wireframe%20.png)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
