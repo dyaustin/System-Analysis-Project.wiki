@@ -39,7 +39,8 @@ Here we list any items removed due to space restrictions and why they were ("not
 No other items were removed from the initial mockup.
 
 ## Use-Case & Diagram
-
+![use case](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/IMG_1320%20(1).jpg)
+![paper use case](https://github.com/dyaustin/System-Analysis-Project/blob/main/Images/UserCase_login_in.pdf)
 ***
 
 
